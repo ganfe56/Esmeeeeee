@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta para Papá</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      height: 100vh;
+      background-image: url("1/foto.jpg"); /* <-- Cambia esto por tu foto */
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      backdrop-filter: brightness(0.5);
+    }
+
+    .carta {
+      background-color: rgba(112, 130, 56, 0.9); /* verde olivo con transparencia */
+      color: #fff;
+      padding: 40px;
+      max-width: 600px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      text-align: center;
+      animation: subir 2s ease-out;
+      transform: translateY(20px);
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 2.5em;
+      animation: aparecer 2s ease-in-out;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      animation: aparecer 3s ease-in-out;
+    }
+
+    .firma {
+      margin-top: 30px;
+      font-style: italic;
+      animation: aparecer 4s ease-in-out;
+    }
+
+    @keyframes subir {
+      from {
+        opacity: 0;
+        transform: translateY(60px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="carta">
+    <h1>¡Feliz Cumpleaños, Papá! 🎉</h1>
+    <p>
+      Hoy celebramos a una persona increíble que siempre ha estado ahí para mí.
+      Gracias por tus consejos, tu amor incondicional y por ser mi ejemplo a seguir.
+    </p>
+    <p>
+      Te quiero muchísimo y me siento muy afortunado de tenerte como padre.
+    </p>
+    <p class="firma">
+      Con todo mi cariño,<br>
+      Hector
+    </p>
+  </div>
+</body>
+</html>
